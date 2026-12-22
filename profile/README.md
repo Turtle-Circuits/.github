@@ -35,46 +35,6 @@ building things that deserve a place in the real world.
 
 ---
 
-## 🐢 What We're Working On
-
-<table>
-<tr>
-<td width="50%">
-
-### ⌚ Wearable Electronics
-- Casio watch modifications
-- Custom watch modules
-- Hardware enhancements
-- Display and interface experiments
-
-</td>
-<td width="50%">
-
-### 🐠 Aquatic Electronics
-- Aquarium automation
-- Temperature monitoring
-- Lighting and control systems
-- Water management systems
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🚗 Automotive Electronics
-- Custom monitoring electronics
-- Sensor interfaces
-- Vehicle accessory projects
-
-</td>
-<td width="50%">
-
-</td>
-</tr>
-</table>
-
----
-
 ## 🌱 Our Approach
 
 We value:
